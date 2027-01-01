@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sis_canvas_light">#F0F4F8</color>
+    <color name="sis_canvas_dark">#0B1120</color>
+    <color name="sis_sky_blue">#0284C7</color>
+</resources>

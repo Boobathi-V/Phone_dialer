@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone</string>
+    <string name="app_full_name">Scalable SIS Phone</string>
+
+    <!-- Notification channels -->
+    <string name="channel_incoming_name">Incoming calls</string>
+    <string name="channel_incoming_desc">Alerts for incoming phone calls</string>
+    <string name="channel_ongoing_name">Ongoing calls</string>
+    <string name="channel_ongoing_desc">Controls for active or held calls</string>
+    <string name="channel_missed_name">Missed calls</string>
+    <string name="channel_missed_desc">Notifications for missed phone calls</string>
+
+    <!-- Actions -->
+    <string name="action_answer">Answer</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_end_call">End call</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_unmute">Unmute</string>
+    <string name="action_call_back">Call back</string>
+    <string name="action_message">Message</string>
+    <string name="missed_call_title">Missed call</string>
+    <plurals name="missed_calls_plural">
+        <item quantity="one">%d missed call</item>
+        <item quantity="other">%d missed calls</item>
+    </plurals>
+    <string name="private_number">Private number</string>
+    <string name="unknown_caller">Unknown</string>
+</resources>
