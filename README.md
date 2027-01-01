@@ -1,6 +1,10 @@
 # SIS Phone 1.2.0
 
-[**Download the Android APK**](https://github.com/Boobathi-V/Phone_dialer/raw/refs/heads/main/apk/SIS-Phone.apk) · Android 10+ · Test build · 29.9 MB
+[**Download the project with the APK parts**](https://github.com/Boobathi-V/Phone_dialer/archive/refs/heads/main.zip) · Android 10+ · Test build · 29.9 MB
+
+Extract the ZIP. On Windows, double-click `apk\assemble.bat` to create `apk\SIS-Phone.apk` without Android Studio. You can also run `run.bat apk` to assemble and install over USB. On Linux or macOS run `cat apk/partaa apk/partab apk/partac > apk/SIS-Phone.apk`.
+
+APK SHA-256 `b60ede3cfacf9708e54bc853e9e27f2c8094c800f0870bc4f580eee2525e2799`
 
 If you installed a previous version with `run.bat`, use the same PC and signing key to update it.
 

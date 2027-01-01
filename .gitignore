@@ -8,3 +8,5 @@ captures/
 .DS_Store
 *.keystore
 *.jks
+
+apk/SIS-Phone.apk

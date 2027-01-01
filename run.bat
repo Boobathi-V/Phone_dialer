@@ -46,6 +46,8 @@ if errorlevel 1 goto buildError
 set "APK=%~dp0app\build\outputs\apk\%MODE%\app-%MODE%.apk"
 goto install
 :prebuilt
+call "%~dp0apk\assemble.bat"
+if errorlevel 1 goto buildError
 echo [2/3] Using the included APK. This has a separate test signing key.
 set "APK=%~dp0apk\SIS-Phone.apk"
 :install
